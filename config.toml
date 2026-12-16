@@ -33,6 +33,10 @@ googleAnalytics = ""  # add your tracking id
     icon = "fab fa-github"
     title = "GitHub"
     url = "https://github.com/tomkimpson"
+  [[params.socialIcons]]
+    icon = "fas fa-pen-nib"
+    title = "Substack"
+    url = "https://tkimpson.substack.com"
 
 [permalinks]
   "/" = "/:filename"

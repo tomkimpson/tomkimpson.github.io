@@ -17,6 +17,7 @@ My research develops mathematical and computational methods for stochastic dynam
 
 * Software <a href="https://github.com/tomkimpson"><i class="fab fa-github"></i></a>
 * Email: <a href="mailto:tom.kimpson@unimelb.edu.au"> tom.kimpson@unimelb.edu.au </a>
+* Writing: [Substack](https://tkimpson.substack.com)
 <!-- * [Blog](/posts) -->
 <!-- * [CV](/resume.pdf)  -->
 
